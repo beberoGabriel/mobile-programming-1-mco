@@ -56,3 +56,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document to-do list project -->
 
 <!-- Document login system -->
+
+<!-- Update grade calculator documentation -->
