@@ -104,3 +104,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Add project development notes -->
 
 <!-- Update coding practice overview -->
+
+<!-- Improve project list formatting -->
