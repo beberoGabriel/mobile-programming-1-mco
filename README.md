@@ -112,3 +112,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update web development description -->
 
 <!-- Improve repository organization notes -->
+
+<!-- Document JavaScript practice -->
