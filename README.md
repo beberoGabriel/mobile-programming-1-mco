@@ -102,3 +102,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Improve online booking system documentation -->
 
 <!-- Add project development notes -->
+
+<!-- Update coding practice overview -->
