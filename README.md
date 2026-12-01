@@ -64,3 +64,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Improve quiz app documentation -->
 
 <!-- Update temperature converter notes -->
+
+<!-- Document attendance system -->
