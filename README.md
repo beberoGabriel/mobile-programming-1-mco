@@ -84,3 +84,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document shopping cart project -->
 
 <!-- Update expense tracker documentation -->
+
+<!-- Document library management system -->
