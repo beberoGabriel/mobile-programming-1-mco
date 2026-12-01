@@ -134,3 +134,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document repository structure -->
 
 <!-- Update project learning objectives -->
+
+<!-- Finalize documentation improvements -->
