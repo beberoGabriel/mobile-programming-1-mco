@@ -70,3 +70,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Improve inventory system documentation -->
 
 <!-- Update personal portfolio notes -->
+
+<!-- Document student management system -->
