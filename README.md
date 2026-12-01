@@ -80,3 +80,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document unit converter -->
 
 <!-- Update simple calculator notes -->
+
+<!-- Document shopping cart project -->
