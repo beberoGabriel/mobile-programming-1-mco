@@ -118,3 +118,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update HTML project descriptions -->
 
 <!-- Improve CSS project notes -->
+
+<!-- Add development progress notes -->
