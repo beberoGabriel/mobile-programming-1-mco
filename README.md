@@ -72,3 +72,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update personal portfolio notes -->
 
 <!-- Document student management system -->
+
+<!-- Update BMI calculator description -->
