@@ -60,3 +60,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update grade calculator documentation -->
 
 <!-- Add digital clock description -->
+
+<!-- Improve quiz app documentation -->
