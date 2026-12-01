@@ -68,3 +68,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document attendance system -->
 
 <!-- Improve inventory system documentation -->
+
+<!-- Update personal portfolio notes -->
