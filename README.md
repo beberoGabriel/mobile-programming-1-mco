@@ -62,3 +62,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Add digital clock description -->
 
 <!-- Improve quiz app documentation -->
+
+<!-- Update temperature converter notes -->
