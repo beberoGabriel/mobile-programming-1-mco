@@ -128,3 +128,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Add coding practice documentation -->
 
 <!-- Update beginner project notes -->
+
+<!-- Improve README project table -->
