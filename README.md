@@ -74,3 +74,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document student management system -->
 
 <!-- Update BMI calculator description -->
+
+<!-- Improve number guessing game notes -->
