@@ -66,3 +66,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update temperature converter notes -->
 
 <!-- Document attendance system -->
+
+<!-- Improve inventory system documentation -->
