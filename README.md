@@ -48,3 +48,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update project documentation -->
 
 <!-- Improve README formatting -->
+
+<!-- Add project overview -->
