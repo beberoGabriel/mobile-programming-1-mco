@@ -78,3 +78,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Improve number guessing game notes -->
 
 <!-- Document unit converter -->
+
+<!-- Update simple calculator notes -->
