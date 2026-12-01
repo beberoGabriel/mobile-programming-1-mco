@@ -52,3 +52,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Add project overview -->
 
 <!-- Document calculator project -->
+
+<!-- Document to-do list project -->
