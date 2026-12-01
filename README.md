@@ -96,3 +96,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update login registration documentation -->
 
 <!-- Document quiz management system -->
+
+<!-- Update bank account system notes -->
