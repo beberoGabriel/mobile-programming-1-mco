@@ -50,3 +50,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Improve README formatting -->
 
 <!-- Add project overview -->
+
+<!-- Document calculator project -->
