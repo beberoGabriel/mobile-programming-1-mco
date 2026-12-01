@@ -90,3 +90,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Improve contact management notes -->
 
 <!-- Update to-do app documentation -->
+
+<!-- Document weather application -->
