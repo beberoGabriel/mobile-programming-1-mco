@@ -92,3 +92,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Update to-do app documentation -->
 
 <!-- Document weather application -->
+
+<!-- Update login registration documentation -->
