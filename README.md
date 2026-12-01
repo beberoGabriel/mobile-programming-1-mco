@@ -58,3 +58,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document login system -->
 
 <!-- Update grade calculator documentation -->
+
+<!-- Add digital clock description -->
