@@ -98,3 +98,5 @@ This repository contains programming exercises and projects developed for learni
 <!-- Document quiz management system -->
 
 <!-- Update bank account system notes -->
+
+<!-- Improve online booking system documentation -->
