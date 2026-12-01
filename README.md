@@ -45,3 +45,4 @@ A collection of 25 beginner-friendly programming projects and exercises created 
 ---
 
 This repository contains programming exercises and projects developed for learning and practice.
+<!-- Update project documentation -->
